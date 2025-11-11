@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SmartQuiz - Test Your Knowledge</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1 class="title">Smart<span>Quiz</span></h1>
+
+    <!-- Start Screen -->
+    <div id="start-screen" class="card fade-in">
+      <h2>Welcome Challenger!</h2>
+      <p>Enter your name to begin the quiz</p>
+      <input type="text" id="username" placeholder="Your name" />
+      <button id="start-btn" class="btn primary">Start Quiz</button>
+    </div>
+
+    <!-- Quiz Screen -->
+    <div id="quiz-screen" class="card hidden fade-in">
+      <div class="top-bar">
+        <span id="timer">⏱️ 05:00</span>
+        <span id="progress">Question <span id="q-no">1</span>/10</span>
+      </div>
+
+      <div id="question-box"></div>
+
+      <div class="controls">
+        <button id="prev-btn" class="btn secondary">← Previous</button>
+        <button id="next-btn" class="btn secondary">Next →</button>
+        <button id="submit-btn" class="btn primary">Submit</button>
+      </div>
+    </div>
+
+    <!-- Result Screen -->
+    <div id="result-screen" class="card hidden fade-in">
+      <h2>🎉 Quiz Completed!</h2>
+      <p id="score-text"></p>
+      <button id="restart-btn" class="btn primary">Restart</button>
+    </div>
+  </div>
+
+  <footer>© 2025 SmartQuiz | Designed by <strong>Gokul M</strong></footer>
+  <script src="script.js"></script>
+</body>
+</html>
